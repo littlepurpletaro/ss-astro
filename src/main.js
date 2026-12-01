@@ -1,6 +1,6 @@
 import { renderHub } from './views/hub.js';
 import { renderWavelengthModule } from './modules/wavelength.js';
-import { renderMoonPhaseModule } from './modules/MoonPhase.js';
+import { renderMoonPhaseModule } from './modules/moonPhase.js';
 import { renderCraterLabModule } from './modules/craterLab.js';
 import { renderSeasonsModule } from './modules/seasons.js';
 import { renderSunspotsModule } from './modules/sunspots.js';
